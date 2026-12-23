@@ -380,6 +380,10 @@ figcaption { font-size: 16px; line-height: 1.35; color: var(--mute); }
   .sheet { max-width: none; padding: 0; }
   .cv h1 { font-size: 25pt; }
   .cv header p { margin-top: 3pt; }
+  .cv header { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .cv header > * { grid-column: 1 / -1; }
+  .cv header h1 { grid-area: 1 / 1; align-self: baseline; }
+  .cv header .pf { grid-area: 1 / 2; align-self: baseline; }
   .cv h2 { margin: 13pt 0 3pt; padding-bottom: 2pt; border-bottom-width: 1pt; font-size: 13pt; break-after: avoid; }
   .cv .job { margin-top: 7pt; }
   .cv .job h3 { font-size: 10.8pt; }
