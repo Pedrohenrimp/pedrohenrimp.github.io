@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Midnight Hauntings | Pedro Mendes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Midnight Hauntings, a stealth game by Pedro Mendes: level design, enemy design and all of the code, with the source of the first version on GitHub.">
+<meta name="author" content="Pedro Mendes">
+<link rel="canonical" href="https://pedrohenrimp.github.io/midnight-hauntings">
+<meta property="og:url" content="https://pedrohenrimp.github.io/midnight-hauntings">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pedro Mendes">
+<meta property="og:title" content="Midnight Hauntings | Pedro Mendes">
+<meta property="og:description" content="Midnight Hauntings, a stealth game by Pedro Mendes: level design, enemy design and all of the code, with the source of the first version on GitHub.">
+<meta property="og:image" content="https://pedrohenrimp.github.io/assets/og/midnight-hauntings.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4b1f7d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=dec9515c">
+<script src="/assets/js/site.js?v=79171cf5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Midnight Hauntings", "description": "Midnight Hauntings, a stealth game by Pedro Mendes: level design, enemy design and all of the code, with the source of the first version on GitHub.", "genre": ["Stealth game"], "gamePlatform": ["PC"], "contributor": {"@type": "Role", "roleName": "Game design and programming. Everything but the art.", "contributor": {"@id": "https://pedrohenrimp.github.io/#pedro"}}, "author": {"@id": "https://pedrohenrimp.github.io/#pedro"}}, {"@type": "Person", "@id": "https://pedrohenrimp.github.io/#pedro", "name": "Pedro Mendes", "alternateName": "Pedro Henrique Mendes Pereira", "jobTitle": ["Lead Game Designer", "Lead Game Programmer"], "worksFor": {"@type": "Organization", "name": "Aurecas", "url": "https://www.aurecas.com/"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidade Federal Fluminense"}, "address": {"@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressCountry": "BR"}, "knowsLanguage": ["pt-BR", "en", "es"], "knowsAbout": ["Game design", "Systems design", "Game economy design", "Monetization", "LiveOps", "Level design", "Narrative design", "Game balancing", "Gameplay programming", "UI programming", "Unity", "C#", "Godot", "GDScript", "Python", "Java", "C", "Virtual reality"], "sameAs": ["https://www.linkedin.com/in/pedrohenrimp", "https://github.com/pedrohenrimp", "https://pedrohenrimp.itch.io"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pedro Mendes", "item": "https://pedrohenrimp.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Midnight Hauntings", "item": "https://pedrohenrimp.github.io/midnight-hauntings"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar bar-game">
+<div class="wrap">
+<a class="brand" href="/">Pedro Mendes</a>
+<nav aria-label="Projects"><a href="/space-defense">Space Defense</a><a href="/devikins">Devikins</a><a href="/dobro-goranku">Dobro Goranku</a><a href="/midnight-hauntings" aria-current="page">Midnight Hauntings</a><a href="/#more">Other projects</a></nav>
+<div class="bar-side"><a href="/resume">Resume</a><a class="pill" href="#contact">Contact me</a></div>
+</div>
+</header>
+<main id="main">
+<section class="top theme t-midnight" aria-label="Overview">
+<div class="wrap">
+<div class="top-main">
+<div class="top-text"><h1>Midnight Hauntings</h1><p class="pos">Solo project, everything but the art</p><p class="lead">A personal project. I made everything but the art: the idea, the rules, the levels, the interface and all of the code. The code of the first version is public.</p><div class="row"><a class="btn btn-acc" href="https://store.steampowered.com/app/4522720/Midnight_Hauntings/">View on Steam</a><a class="btn btn-out" href="https://github.com/Pedrohenrimp/Midnight-Hauntings">Code on GitHub</a></div></div>
+<div class="top-planet"><img class="planet" data-planet="midnight-hauntings" src="/assets/img/planet-midnight-hauntings-640.webp" srcset="/assets/img/planet-midnight-hauntings-160.webp 160w, /assets/img/planet-midnight-hauntings-640.webp 640w" sizes="280px" width="640" height="640" alt="Midnight Hauntings from above: colored lights in a graveyard" fetchpriority="high"></div>
+</div>
+<dl class="top-facts">
+<div><dt>Made with</dt><dd>Unity, C#, NavMesh</dd></div>
+<div><dt>The game</dt><dd>Stealth game for PC, coming soon on Steam</dd></div>
+</dl>
+</div>
+</section>
+<div class="lay t-midnight">
+<nav class="index" aria-label="On this page"><ul><li><a href="#goal">The goal of a level</a></li><li><a href="#light">Light and stealth</a></li><li><a href="#monsters">Monsters</a></li><li><a href="#items">Items</a></li><li><a href="#menus">End of level and saves</a></li><li><a href="#code">Performance and code</a></li></ul></nav>
+<div class="secs">
+<section aria-label="My work in this game">
+<dl class="over">
+<div><dt>Game design</dt><dd><ul><li><a href="#goal">Core loop</a></li><li><a href="#goal">Level design</a></li><li><a href="#monsters">Enemy design</a></li></ul></dd></div>
+<div><dt>Programming</dt><dd><ul><li><a href="#goal">Gameplay programming</a></li><li><a href="#monsters">AI programming</a></li><li><a href="#menus">UI programming</a></li><li><a href="#menus">Data persistence</a></li><li><a href="#code">Performance optimization</a></li></ul></dd></div>
+</dl>
+</section>
+<section id="goal" class="mech" aria-labelledby="h-goal">
+<h2 id="h-goal">The goal of a level</h2>
+<div class="media"><figure class="shot"><a class="zoom" href="/assets/img/mn-cauldron.webp" data-w="1440" data-h="809" data-cap="All potions collected: the cauldron is ready" style="aspect-ratio:1440/809"><img src="/assets/img/mn-cauldron-640.webp" srcset="/assets/img/mn-cauldron-640.webp 640w, /assets/img/mn-cauldron.webp 1440w" sizes="(max-width: 820px) 92vw, (max-width: 1040px) 54vw, 610px" width="1440" height="809" alt="A small graveyard with the cauldron lit in green and the crypt behind it"></a><figcaption>All potions collected: the cauldron is ready</figcaption></figure></div>
+<p class="how">Every level is a graveyard. The player has to find the potions, take them to the cauldron and leave through the crypt that it opens. The ritual ends at 3 a.m., which gives three minutes for everything.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Level design</dt><dd>Built the graveyards, from a small one with a single potion to large ones with ten.</dd></div>
+<div><dt>Gameplay programming</dt><dd>Programmed movement, dash, potions, cauldron, crypt and clock.</dd></div>
+</dl>
+</div>
+</section>
+<section id="light" class="mech" aria-labelledby="h-light">
+<h2 id="h-light">Light and stealth</h2>
+<div class="media"><figure class="shot"><a class="zoom" href="/assets/img/mn-cones.webp" data-w="1440" data-h="809" data-cap="Four colors, four kinds of monster" style="aspect-ratio:1440/809"><img src="/assets/img/mn-cones-640.webp" srcset="/assets/img/mn-cones-640.webp 640w, /assets/img/mn-cones.webp 1440w" sizes="(max-width: 820px) 92vw, (max-width: 1040px) 54vw, 610px" width="1440" height="809" alt="A large graveyard with lights in four colors" loading="lazy" decoding="async"></a><figcaption>Four colors, four kinds of monster</figcaption></figure></div>
+<p class="how">Each monster lights the ground it can see, in its own color. Stepping into the light costs a life. Since the danger is drawn on the floor, the player can read the graveyard and choose a path before moving.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Systems design</dt><dd>Defined how each monster sees, and what a mistake costs.</dd></div>
+<div><dt>Gameplay programming</dt><dd>Programmed detection, lives and the few seconds of protection after a hit.</dd></div>
+</dl>
+</div>
+</section>
+<section id="monsters" class="across" aria-labelledby="h-monsters">
+<div class="wide-top"><h2 id="h-monsters">Monsters</h2><p>Four monsters that ask for different ways of moving. Each one also has a dark version, harder to predict.</p></div>
+<div class="grid g4">
+<article class="pic"><a class="zoom" href="/assets/img/mn-pumpkin.webp" data-w="820" data-h="492" data-cap="Pumpkin" style="aspect-ratio:5/4"><img src="/assets/img/mn-pumpkin-640.webp" srcset="/assets/img/mn-pumpkin-640.webp 640w, /assets/img/mn-pumpkin.webp 820w" sizes="(max-width: 640px) 46vw, 260px" width="820" height="492" alt="Pumpkin and its light" style="--p:10% 40%" loading="lazy" decoding="async"></a><h3>Pumpkin</h3><p>Walks back and forth in a straight line. Its light is small.</p></article>
+<article class="pic"><a class="zoom" href="/assets/img/mn-scarecrow.webp" data-w="820" data-h="492" data-cap="Scarecrow" style="aspect-ratio:5/4"><img src="/assets/img/mn-scarecrow-640.webp" srcset="/assets/img/mn-scarecrow-640.webp 640w, /assets/img/mn-scarecrow.webp 820w" sizes="(max-width: 640px) 46vw, 260px" width="820" height="492" alt="Scarecrow and its light" style="--p:10% 40%" loading="lazy" decoding="async"></a><h3>Scarecrow</h3><p>Stays in place and turns 90 degrees at a time.</p></article>
+<article class="pic"><a class="zoom" href="/assets/img/mn-dracula.webp" data-w="820" data-h="492" data-cap="Dracula" style="aspect-ratio:5/4"><img src="/assets/img/mn-dracula-640.webp" srcset="/assets/img/mn-dracula-640.webp 640w, /assets/img/mn-dracula.webp 820w" sizes="(max-width: 640px) 46vw, 260px" width="820" height="492" alt="Dracula and his light" style="--p:10% 40%" loading="lazy" decoding="async"></a><h3>Dracula</h3><p>Sleeps in the coffin and rises at intervals. His light is the widest.</p></article>
+<article class="pic"><a class="zoom" href="/assets/img/mn-frank.webp" data-w="820" data-h="492" data-cap="Frankenstein" style="aspect-ratio:5/4"><img src="/assets/img/mn-frank-640.webp" srcset="/assets/img/mn-frank-640.webp 640w, /assets/img/mn-frank.webp 820w" sizes="(max-width: 640px) 46vw, 260px" width="820" height="492" alt="Frankenstein and his light" style="--p:40% 40%" loading="lazy" decoding="async"></a><h3>Frankenstein</h3><p>Patrols in a straight line. The dark one follows the player it notices.</p></article>
+</div>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Enemy design</dt><dd>Designed the four monsters and their dark versions.</dd></div>
+<div><dt>AI programming</dt><dd>Programmed patrols, turns and the chase with NavMesh.</dd></div>
+<div><dt>Game balancing</dt><dd>Tuned speed, reach and waiting time, level by level.</dd></div>
+</dl>
+</div>
+</section>
+<section id="items" class="mech" aria-labelledby="h-items">
+<h2 id="h-items">Items</h2>
+<div class="media"><figure class="shot"><a class="zoom" href="/assets/img/mn-shield.webp" data-w="1440" data-h="809" data-cap="The shield in use, with one life left" style="aspect-ratio:1440/809"><img src="/assets/img/mn-shield-640.webp" srcset="/assets/img/mn-shield-640.webp 640w, /assets/img/mn-shield.webp 1440w" sizes="(max-width: 820px) 92vw, (max-width: 1040px) 54vw, 610px" width="1440" height="809" alt="The player inside a shield, in the light of a scarecrow" loading="lazy" decoding="async"></a><figcaption>The shield in use, with one life left</figcaption></figure></div>
+<p class="how">Three items help the player, on the keys Q, E and R. Here the shield is active: with one life left, it lets the player pass through the light of a scarecrow.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Systems design</dt><dd>Designed the items and where they are worth using.</dd></div>
+<div><dt>Gameplay programming</dt><dd>Programmed their effects and the bar that shows them.</dd></div>
+</dl>
+</div>
+</section>
+<section id="menus" class="mech" aria-labelledby="h-menus">
+<h2 id="h-menus">End of level, saves and settings</h2>
+<div class="media"><figure class="shot"><a class="zoom" href="/assets/img/mn-win.webp" data-w="1440" data-h="809" data-cap="End of a level, with three stars" style="aspect-ratio:1440/809"><img src="/assets/img/mn-win-640.webp" srcset="/assets/img/mn-win-640.webp 640w, /assets/img/mn-win.webp 1440w" sizes="(max-width: 820px) 92vw, (max-width: 1040px) 54vw, 610px" width="1440" height="809" alt="The end of a level, with three stars and the buttons to go on" loading="lazy" decoding="async"></a><figcaption>End of a level, with three stars</figcaption></figure></div>
+<p class="how">Each life left becomes a star. The progress is saved, so the menu offers to continue from the last level.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>UI programming</dt><dd>Programmed the menus, the pause and the end screens.</dd></div>
+<div><dt>Data persistence</dt><dd>Programmed the saves and the settings.</dd></div>
+</dl>
+</div>
+</section>
+<section id="code" class="across" aria-labelledby="h-code">
+<h2 id="h-code">Performance and code</h2>
+<div class="notes">
+<article>
+<h3>Detail that follows the frame rate</h3>
+<p>Each model checks the frame rate once a second. When it gets too close to the limit, the model gives up one level of detail, and gets it back when there is room.</p>
+<p><strong>What I did.</strong> Created and programmed this system. The code is in <a href="https://github.com/Pedrohenrimp/Midnight-Hauntings/blob/main/Assets/_Game/Scripts/General/LODManager.cs">LODManager.cs</a>.</p>
+</article>
+<article>
+<h3>Events between objects</h3>
+<p>The last potion lights the cauldron, the cauldron opens the crypt, the crypt ends the level. Each object only announces its part.</p>
+<p><strong>What I did.</strong> Structured the game with events, so a new step does not change the others.</p>
+</article>
+</div>
+</section>
+</div>
+</div>
+</main>
+<nav class="next" aria-label="Next project">
+<div class="wrap"><img class="planet" data-planet="biorama" src="/assets/img/planet-biorama-640.webp" srcset="/assets/img/planet-biorama-160.webp 160w, /assets/img/planet-biorama-640.webp 640w" sizes="110px" width="640" height="640" alt="" loading="lazy" decoding="async"><div><p>Next project</p><a href="/biorama">Biorama</a></div></div>
+</nav>
+<footer class="foot" id="contact">
+<div class="wrap">
+<div class="reach">
+<a class="mail" href="mailto:pedrohenrimp@gmail.com"><svg class="ic" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg><span>pedrohenrimp@gmail.com</span></a>
+<a class="mail" href="https://www.linkedin.com/in/pedrohenrimp"><svg class="ic" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg><span>linkedin.com/in/pedrohenrimp</span></a>
+</div>
+<ul><li><button type="button" data-copy="pedrohenrimp@gmail.com" hidden>Copy email</button></li><li><a href="https://github.com/pedrohenrimp">GitHub</a></li><li><a href="https://pedrohenrimp.itch.io">itch.io</a></li><li><a href="/pedro-mendes-resume.pdf">Resume (PDF)</a></li></ul>
+<small>Midnight Hauntings by Pedro Mendes. Screens from the game.</small>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Space Defense | Pedro Mendes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="What Pedro Mendes did in Space Defense, an idle tower defense by Aurecas: systems, economy, LiveOps and level design, plus all of the Unity code.">
+<meta name="author" content="Pedro Mendes">
+<link rel="canonical" href="https://pedrohenrimp.github.io/space-defense">
+<meta property="og:url" content="https://pedrohenrimp.github.io/space-defense">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pedro Mendes">
+<meta property="og:title" content="Space Defense | Pedro Mendes">
+<meta property="og:description" content="What Pedro Mendes did in Space Defense, an idle tower defense by Aurecas: systems, economy, LiveOps and level design, plus all of the Unity code.">
+<meta property="og:image" content="https://pedrohenrimp.github.io/assets/og/space-defense.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#143f9e">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=dec9515c">
+<script src="/assets/js/site.js?v=79171cf5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Space Defense", "description": "What Pedro Mendes did in Space Defense, an idle tower defense by Aurecas: systems, economy, LiveOps and level design, plus all of the Unity code.", "genre": ["Tower defense", "Idle game"], "gamePlatform": ["Android"], "contributor": {"@type": "Role", "roleName": "Game design and programming. Everything but the art.", "contributor": {"@id": "https://pedrohenrimp.github.io/#pedro"}}, "publisher": {"@type": "Organization", "name": "Aurecas"}}, {"@type": "Person", "@id": "https://pedrohenrimp.github.io/#pedro", "name": "Pedro Mendes", "alternateName": "Pedro Henrique Mendes Pereira", "jobTitle": ["Lead Game Designer", "Lead Game Programmer"], "worksFor": {"@type": "Organization", "name": "Aurecas", "url": "https://www.aurecas.com/"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidade Federal Fluminense"}, "address": {"@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressCountry": "BR"}, "knowsLanguage": ["pt-BR", "en", "es"], "knowsAbout": ["Game design", "Systems design", "Game economy design", "Monetization", "LiveOps", "Level design", "Narrative design", "Game balancing", "Gameplay programming", "UI programming", "Unity", "C#", "Godot", "GDScript", "Python", "Java", "C", "Virtual reality"], "sameAs": ["https://www.linkedin.com/in/pedrohenrimp", "https://github.com/pedrohenrimp", "https://pedrohenrimp.itch.io"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pedro Mendes", "item": "https://pedrohenrimp.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Space Defense", "item": "https://pedrohenrimp.github.io/space-defense"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar bar-game">
+<div class="wrap">
+<a class="brand" href="/">Pedro Mendes</a>
+<nav aria-label="Projects"><a href="/space-defense" aria-current="page">Space Defense</a><a href="/devikins">Devikins</a><a href="/dobro-goranku">Dobro Goranku</a><a href="/midnight-hauntings">Midnight Hauntings</a><a href="/#more">Other projects</a></nav>
+<div class="bar-side"><a href="/resume">Resume</a><a class="pill" href="#contact">Contact me</a></div>
+</div>
+</header>
+<main id="main">
+<section class="top theme t-space" aria-label="Overview">
+<div class="wrap">
+<div class="top-main">
+<div class="top-text"><h1>Space Defense</h1><p class="pos">Lead Game Designer and Lead Game Programmer</p><p class="lead">I made the new version of this game: the design, the balance and all of the code. I also direct the art team, from the style to the delivery dates.</p><div class="row"><a class="btn btn-acc" href="https://play.google.com/store/apps/details?id=com.aurecas.spacetowerdefense">View on Google Play</a></div></div>
+<div class="top-planet"><img class="planet" data-planet="space-defense" src="/assets/img/planet-space-defense-640.webp" srcset="/assets/img/planet-space-defense-160.webp 160w, /assets/img/planet-space-defense-640.webp 640w" sizes="280px" width="640" height="640" alt="A Space Defense match: the base and its stations surrounded by enemies" fetchpriority="high"></div>
+</div>
+<dl class="top-facts">
+<div><dt>Studio and dates</dt><dd>Aurecas, December 2025 to now</dd></div>
+<div><dt>Made with</dt><dd>Unity, C#, Addressables, PlayFab, Firebase, BigQuery</dd></div>
+<div><dt>The game</dt><dd>Idle tower defense for mobile, with over 10,000 downloads on Google Play</dd></div>
+</dl>
+</div>
+</section>
+<div class="lay t-space">
+<nav class="index" aria-label="On this page"><ul><li><a href="#stations">Base and stations</a></li><li><a href="#perks">Perks</a></li><li><a href="#skills">Special skills</a></li><li><a href="#biomes">Biomes and enemies</a></li><li><a href="#upgrades">Upgrades</a></li><li><a href="#endless">Endless Challenge</a></li><li><a href="#more">Also in the game</a></li></ul></nav>
+<div class="secs">
+<section aria-label="My work in this game">
+<dl class="over">
+<div><dt>Game design</dt><dd><ul><li><a href="#stations">Systems design</a></li><li><a href="#upgrades">Economy design</a></li><li><a href="#perks">Monetization</a></li><li><a href="#endless">LiveOps</a></li><li><a href="#biomes">Level design</a></li><li><a href="#endless">Game balancing</a></li></ul></dd></div>
+<div><dt>Programming</dt><dd><ul><li><a href="#stations">Gameplay programming</a></li><li><a href="#perks">UI programming</a></li><li><a href="#biomes">Procedural generation</a></li><li><a href="#upgrades">Data persistence</a></li><li>Performance optimization</li><li><a href="#stations">Tools programming</a></li></ul></dd></div>
+</dl>
+</section>
+<section id="stations" class="mech" aria-labelledby="h-stations">
+<h2 id="h-stations">Base and stations</h2>
+<div class="media"><div class="stage"><div class="pair"><figure class="shot"><a class="zoom" href="/assets/img/sn-field.webp" data-w="556" data-h="741" data-cap="A full base in Wild Field" style="aspect-ratio:3/4"><img src="/assets/img/sn-field.webp" width="556" height="741" alt="A match in Wild Field, with the base and six stations"></a><figcaption>A full base in Wild Field</figcaption></figure><figure class="shot"><a class="zoom" href="/assets/img/sn-panel.webp" data-w="474" data-h="632" data-cap="Attributes and target priority" style="aspect-ratio:3/4"><img src="/assets/img/sn-panel.webp" width="474" height="632" alt="The panel of the base, with its attributes and its target priority"></a><figcaption>Attributes and target priority</figcaption></figure></div></div></div>
+<p class="how">The base stands in the center of the map with six slots around it. Each slot takes a station with one job: lasers from the sky, homing missiles, drones, a field that slows enemies, a beam that freezes them. The player also decides what each one aims at first.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Systems design</dt><dd>Designed the base and 15 stations: effect, targets and upgrades of each one.</dd></div>
+<div><dt>Gameplay programming</dt><dd>Programmed targeting, projectiles, effects and the panel inside the match.</dd></div>
+<div><dt>Tools programming</dt><dd>Built a Unity editor tool that registers a new station and checks if anything is missing.</dd></div>
+</dl>
+</div>
+</section>
+<section id="perks" class="mech" aria-labelledby="h-perks">
+<h2 id="h-perks">Perks</h2>
+<div class="media"><div class="stage"><div class="pair"><figure class="shot"><a class="zoom" href="/assets/img/sn-perk.webp" data-w="556" data-h="741" data-cap="Three perks and the reroll" style="aspect-ratio:3/4"><img src="/assets/img/sn-perk.webp" width="556" height="741" alt="The perk screen, with three cards and a reroll button" loading="lazy" decoding="async"></a><figcaption>Three perks and the reroll</figcaption></figure><figure class="shot"><a class="zoom" href="/assets/img/sn-forest.webp" data-w="556" data-h="741" data-cap="The bar that calls them" style="aspect-ratio:3/4"><img src="/assets/img/sn-forest.webp" width="556" height="741" alt="A match in Misty Forest with the experience bar full" loading="lazy" decoding="async"></a><figcaption>The bar that calls them</figcaption></figure></div></div></div>
+<p class="how">Defeated enemies fill the bar at the top. When it is full, the match stops and offers three perks: a new station or an upgrade to one already built. While there are empty slots, stations show up more often. As the waves go by, rare upgrades take the place of common ones.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Progression design</dt><dd>Wrote the rules that choose the three cards.</dd></div>
+<div><dt>Monetization</dt><dd>Placed an optional ad here: watching it deals three new cards.</dd></div>
+<div><dt>UI programming</dt><dd>Programmed the screen, the cards and their animations.</dd></div>
+</dl>
+</div>
+</section>
+<section id="skills" class="mech" aria-labelledby="h-skills">
+<h2 id="h-skills">Special skills</h2>
+<div class="media"><div class="stage"><figure class="shot"><a class="zoom" href="/assets/img/sn-swamp.webp" data-w="556" data-h="741" data-cap="Lightning around the base" style="aspect-ratio:3/4"><img src="/assets/img/sn-swamp.webp" width="556" height="741" alt="Lightning runs in a ring around the base in the Abyssal Swamp" loading="lazy" decoding="async"></a><figcaption>Lightning around the base</figcaption></figure></div></div>
+<p class="how">The player takes up to four skills into a match and fires them by hand. One strikes with lightning, others freeze every enemy, repair the base or block all damage for a while. In a game that mostly plays itself, they are the moment that asks for timing.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Combat design</dt><dd>Designed ten skills, their five levels and when each slot opens.</dd></div>
+<div><dt>Gameplay programming</dt><dd>Programmed the effects, the aiming and the cooldowns.</dd></div>
+</dl>
+</div>
+</section>
+<section id="biomes" class="across" aria-labelledby="h-biomes">
+<div class="wide-top"><h2 id="h-biomes">Biomes and enemies</h2><p>Five biomes, each with its own stations and its own enemies: fast ones that come in swarms, normal ones and slow tanks, on the ground or in the air. A planet has up to 20 waves and ends with a boss.</p></div>
+<div class="grid g5">
+<figure class="shot"><a class="zoom" href="/assets/img/sn-planets.webp" data-w="556" data-h="741" data-cap="Planets" style="aspect-ratio:3/4"><img src="/assets/img/sn-planets.webp" width="556" height="741" alt="Planets with mixed terrains" style="--p:50% 40%" loading="lazy" decoding="async"></a><figcaption>Planets</figcaption></figure>
+<figure class="shot"><a class="zoom" href="/assets/img/sq-field.webp" data-w="400" data-h="480" data-cap="Wild Field" style="aspect-ratio:3/4"><img src="/assets/img/sq-field.webp" width="400" height="480" alt="A match in Wild Field" style="--p:50% 60%" loading="lazy" decoding="async"></a><figcaption>Wild Field</figcaption></figure>
+<figure class="shot"><a class="zoom" href="/assets/img/sn-desert.webp" data-w="556" data-h="741" data-cap="Cosmic Desert" style="aspect-ratio:3/4"><img src="/assets/img/sn-desert.webp" width="556" height="741" alt="A match in Cosmic Desert" style="--p:50% 0" loading="lazy" decoding="async"></a><figcaption>Cosmic Desert</figcaption></figure>
+<figure class="shot"><a class="zoom" href="/assets/img/sn-tundra.webp" data-w="556" data-h="741" data-cap="Boreal Tundra" style="aspect-ratio:3/4"><img src="/assets/img/sn-tundra.webp" width="556" height="741" alt="A match in Boreal Tundra" style="--p:50% 0" loading="lazy" decoding="async"></a><figcaption>Boreal Tundra</figcaption></figure>
+<figure class="shot"><a class="zoom" href="/assets/img/sq-forest.webp" data-w="400" data-h="480" data-cap="Misty Forest" style="aspect-ratio:3/4"><img src="/assets/img/sq-forest.webp" width="400" height="480" alt="A match in Misty Forest" style="--p:50% 60%" loading="lazy" decoding="async"></a><figcaption>Misty Forest</figcaption></figure>
+</div>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Level design</dt><dd>Defined the waves, the bosses and the difficulty of each planet.</dd></div>
+<div><dt>Enemy design</dt><dd>Defined type, speed and movement of every enemy, and what the art team needed to draw it.</dd></div>
+<div><dt>Procedural generation</dt><dd>Programmed the generator that builds each map from a fixed seed, so everyone gets the same planet.</dd></div>
+</dl>
+</div>
+</section>
+<section id="upgrades" class="mech" aria-labelledby="h-upgrades">
+<h2 id="h-upgrades">Permanent upgrades</h2>
+<div class="media"><div class="stage"><figure class="shot"><a class="zoom" href="/assets/img/sn-up.webp" data-w="556" data-h="741" data-cap="General bonuses, by rarity" style="aspect-ratio:3/4"><img src="/assets/img/sn-up.webp" width="556" height="741" alt="The upgrades screen, with cards, levels and costs" loading="lazy" decoding="async"></a><figcaption>General bonuses, by rarity</figcaption></figure></div></div>
+<p class="how">Between matches, coins, gems and cards improve the base, the stations, the skills and a set of general bonuses, such as a better chance of legendary perks. The cards come from chests, and a chest can go up a level before it opens.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>Economy design</dt><dd>Defined the currencies, what each mode pays and what each upgrade costs.</dd></div>
+<div><dt>UI programming</dt><dd>Programmed the four tabs, the cards and the opening of the chests.</dd></div>
+<div><dt>Data persistence</dt><dd>Programmed the saves, including a match left halfway.</dd></div>
+</dl>
+</div>
+</section>
+<section id="endless" class="mech" aria-labelledby="h-endless">
+<h2 id="h-endless">Endless Challenge</h2>
+<div class="media"><div class="stage"><div class="pair"><figure class="shot"><a class="zoom" href="/assets/img/sn-event.webp" data-w="540" data-h="720" data-cap="Biome, rule and rewards" style="aspect-ratio:3/4"><img src="/assets/img/sn-event.webp" width="540" height="720" alt="The event screen, with biome, rule, event base and rewards" loading="lazy" decoding="async"></a><figcaption>Biome, rule and rewards</figcaption></figure><figure class="shot"><a class="zoom" href="/assets/img/sn-rank.webp" data-w="540" data-h="720" data-cap="Ranking" style="aspect-ratio:3/4"><img src="/assets/img/sn-rank.webp" width="540" height="720" alt="The ranking of the event, with player names blurred" loading="lazy" decoding="async"></a><figcaption>Ranking</figcaption></figure></div></div></div>
+<p class="how">An event that opens every weekend. Everyone plays the same biome with one changed rule, such as twice the enemies with half the health, and the match only ends when the base falls. The wave reached goes to a ranking, and rewards wait along the way.</p>
+<div class="did">
+<h3>What I did</h3>
+<dl>
+<div><dt>LiveOps</dt><dd>Designed the weekly calendar, eleven changed rules, the event currency and the rewards.</dd></div>
+<div><dt>Gameplay programming</dt><dd>Programmed the endless match, the screens and the ranking on PlayFab.</dd></div>
+<div><dt>Game balancing</dt><dd>Ran stress tests and adjusted the enemies before the launch.</dd></div>
+</dl>
+</div>
+</section>
+<section id="more" class="across" aria-labelledby="h-more">
+<h2 id="h-more">Also in the game</h2>
+<div class="notes">
+<article>
+<h3>Patrol</h3>
+<p>Five maps drawn every twelve hours, close to the player's level, so nobody has to repeat the same planet. The easiest and the hardest are for VIP players.</p>
+<p><strong>What I did.</strong> Designed the rules and programmed the generator, the list and the screens.</p>
+</article>
+<article>
+<h3>Expedition Pass, VIP and store</h3>
+<p>A monthly pass with 90 levels, a VIP plan without ads and offers that appear at a set moment, such as the end of the tutorial or a new biome.</p>
+<p><strong>What I did.</strong> Defined the offers, their moments and the ad placements. Programmed the pass, the store and the ads.</p>
+</article>
+<article>
+<h3>Onboarding</h3>
+<p>The first match teaches one thing at a time. Later, each feature opens together with what the player needs to use it.</p>
+<p><strong>What I did.</strong> Planned the first hours of the game and programmed the guided match.</p>
+</article>
+<article>
+<h3>Game data</h3>
+<p>Matches, purchases and progress send events to Firebase and BigQuery.</p>
+<p><strong>What I did.</strong> Defined what to measure and use it to see where players stop and which stations dominate.</p>
+</article>
+</div>
+</section>
+</div>
+</div>
+</main>
+<nav class="next" aria-label="Next project">
+<div class="wrap"><img class="planet" data-planet="devikins" src="/assets/img/planet-devikins-640.webp" srcset="/assets/img/planet-devikins-160.webp 160w, /assets/img/planet-devikins-640.webp 640w" sizes="110px" width="640" height="640" alt="" loading="lazy" decoding="async"><div><p>Next project</p><a href="/devikins">Devikins</a></div></div>
+</nav>
+<footer class="foot" id="contact">
+<div class="wrap">
+<div class="reach">
+<a class="mail" href="mailto:pedrohenrimp@gmail.com"><svg class="ic" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg><span>pedrohenrimp@gmail.com</span></a>
+<a class="mail" href="https://www.linkedin.com/in/pedrohenrimp"><svg class="ic" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg><span>linkedin.com/in/pedrohenrimp</span></a>
+</div>
+<ul><li><button type="button" data-copy="pedrohenrimp@gmail.com" hidden>Copy email</button></li><li><a href="https://github.com/pedrohenrimp">GitHub</a></li><li><a href="https://pedrohenrimp.itch.io">itch.io</a></li><li><a href="/pedro-mendes-resume.pdf">Resume (PDF)</a></li></ul>
+<small>Space Defense art by the Aurecas team.</small>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,468 @@
+# Pedro Mendes, game designer and programmer
+
+> Portfolio of Pedro Mendes, game designer and programmer from Rio de Janeiro. Five years in live-service games: Space Defense, Devikins and Dobro Goranku.
+
+I design game systems and write the code that runs them. I lead design and programming at Aurecas, after four years at MoonLabs Studios.
+
+## Pages
+
+- [Space Defense](https://pedrohenrimp.github.io/space-defense): Game design and programming. Everything but the art. Idle tower defense for mobile. Aurecas, 2025 to now.
+- [Devikins](https://pedrohenrimp.github.io/devikins): Game design and client programming. Turn-based RPG for Android, iOS and PC. MoonLabs Studios, 2021 to 2026.
+- [Dobro Goranku](https://pedrohenrimp.github.io/dobro-goranku): Client programming. Trading card game for PC and mobile. MoonLabs Studios, online from 2025 to 2026.
+- [Midnight Hauntings](https://pedrohenrimp.github.io/midnight-hauntings): Game design and programming. Everything but the art. Stealth game for PC, made in Unity. Solo project, coming soon on Steam.
+- [Biorama](https://pedrohenrimp.github.io/biorama): Game design and programming. Everything but the art. Platformer for PC, made in Unity. Final project of my degree.
+- [AstroRoll](https://pedrohenrimp.github.io/astroroll): Lead programming in VR. VR game played in a real wheelchair. SenseGames and UFF.
+- [GuardaMar](https://pedrohenrimp.github.io/guardamar): Unity development in VR. VR game under water. SenseGames and UFF.
+- [Canoa Yamí](https://pedrohenrimp.github.io/canoa-yami): Lead programming in VR. VR game on a river at night. SenseGames and UFF.
+- [Resume](https://pedrohenrimp.github.io/resume): experience, skills, education and publications
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/pedrohenrimp): full profile
+- [GitHub](https://github.com/pedrohenrimp): public code
+
+## Facts
+
+- Experience: 5 years in live-service games (Space Defense, Devikins and Dobro Goranku)
+- Engines and code: Unity with C#, Godot with GDScript (Also Python, Java and C)
+- Languages: English, Spanish and Portuguese (Fluent, advanced and native)
+- Based in: Rio de Janeiro, Brazil. Open to remote work or relocation.
+
+## Space Defense
+
+- Page: [Space Defense](https://pedrohenrimp.github.io/space-defense)
+- Position: Lead Game Designer and Lead Game Programmer
+- Role: Game design and programming. Everything but the art.
+- About: Idle tower defense for mobile. Aurecas, 2025 to now.
+- Game design: Systems design, Economy design, Monetization, LiveOps, Level design, Game balancing
+- Programming: Gameplay programming, UI programming, Procedural generation, Data persistence, Performance optimization, Tools programming
+- [View on Google Play](https://play.google.com/store/apps/details?id=com.aurecas.spacetowerdefense)
+
+I made the new version of this game: the design, the balance and all of the code. I also direct the art team, from the style to the delivery dates.
+
+### Base and stations
+
+The base stands in the center of the map with six slots around it. Each slot takes a station with one job: lasers from the sky, homing missiles, drones, a field that slows enemies, a beam that freezes them. The player also decides what each one aims at first.
+
+- Systems design: Designed the base and 15 stations: effect, targets and upgrades of each one.
+- Gameplay programming: Programmed targeting, projectiles, effects and the panel inside the match.
+- Tools programming: Built a Unity editor tool that registers a new station and checks if anything is missing.
+
+### Perks
+
+Defeated enemies fill the bar at the top. When it is full, the match stops and offers three perks: a new station or an upgrade to one already built. While there are empty slots, stations show up more often. As the waves go by, rare upgrades take the place of common ones.
+
+- Progression design: Wrote the rules that choose the three cards.
+- Monetization: Placed an optional ad here: watching it deals three new cards.
+- UI programming: Programmed the screen, the cards and their animations.
+
+### Special skills
+
+The player takes up to four skills into a match and fires them by hand. One strikes with lightning, others freeze every enemy, repair the base or block all damage for a while. In a game that mostly plays itself, they are the moment that asks for timing.
+
+- Combat design: Designed ten skills, their five levels and when each slot opens.
+- Gameplay programming: Programmed the effects, the aiming and the cooldowns.
+
+### Biomes and enemies
+
+Five biomes, each with its own stations and its own enemies: fast ones that come in swarms, normal ones and slow tanks, on the ground or in the air. A planet has up to 20 waves and ends with a boss.
+
+- Level design: Defined the waves, the bosses and the difficulty of each planet.
+- Enemy design: Defined type, speed and movement of every enemy, and what the art team needed to draw it.
+- Procedural generation: Programmed the generator that builds each map from a fixed seed, so everyone gets the same planet.
+
+### Permanent upgrades
+
+Between matches, coins, gems and cards improve the base, the stations, the skills and a set of general bonuses, such as a better chance of legendary perks. The cards come from chests, and a chest can go up a level before it opens.
+
+- Economy design: Defined the currencies, what each mode pays and what each upgrade costs.
+- UI programming: Programmed the four tabs, the cards and the opening of the chests.
+- Data persistence: Programmed the saves, including a match left halfway.
+
+### Endless Challenge
+
+An event that opens every weekend. Everyone plays the same biome with one changed rule, such as twice the enemies with half the health, and the match only ends when the base falls. The wave reached goes to a ranking, and rewards wait along the way.
+
+- LiveOps: Designed the weekly calendar, eleven changed rules, the event currency and the rewards.
+- Gameplay programming: Programmed the endless match, the screens and the ranking on PlayFab.
+- Game balancing: Ran stress tests and adjusted the enemies before the launch.
+
+### Patrol
+
+Five maps drawn every twelve hours, close to the player's level, so nobody has to repeat the same planet. The easiest and the hardest are for VIP players.
+
+- What I did: Designed the rules and programmed the generator, the list and the screens.
+
+### Expedition Pass, VIP and store
+
+A monthly pass with 90 levels, a VIP plan without ads and offers that appear at a set moment, such as the end of the tutorial or a new biome.
+
+- What I did: Defined the offers, their moments and the ad placements. Programmed the pass, the store and the ads.
+
+### Onboarding
+
+The first match teaches one thing at a time. Later, each feature opens together with what the player needs to use it.
+
+- What I did: Planned the first hours of the game and programmed the guided match.
+
+### Game data
+
+Matches, purchases and progress send events to Firebase and BigQuery.
+
+- What I did: Defined what to measure and use it to see where players stop and which stations dominate.
+
+## Devikins
+
+- Page: [Devikins](https://pedrohenrimp.github.io/devikins)
+- Position: Principal Game Designer, Game Software Engineer and Technical Director
+- Role: Game design and client programming.
+- About: Turn-based RPG for Android, iOS and PC. MoonLabs Studios, 2021 to 2026.
+- Game design: Combat design, Systems design, Economy design, Monetization, LiveOps, Level design, Narrative design
+- Programming: UI programming, Gameplay programming, Progression systems, Data-driven content, Localization
+
+I joined at the end of 2021 to program the client and became the game's principal designer in January 2024, without leaving the code. I was also technical director, with art, scope and deadlines to coordinate.
+
+### Combat
+
+Two teams of four fight in turns. Every weapon has an element, and each of the five ancestries resists some elements and suffers from others. Each personality also handles some weapons better, so the player builds the team around these matches.
+
+- Combat design and balancing: Balanced elements, weapons, skills and enemies, so that no ancestry was always the best choice.
+- Gameplay programming: Programmed combat skills and enemies, and improved the battle system.
+
+### Weapons and equipment
+
+Weapons, equipment and skills gain stars when they are improved. Before confirming, the player sees the current numbers beside the new ones. Weapons wear out in battle and can be restored, and the forge turns materials into new pieces.
+
+- Progression design: Designed the character progression and the cost of each level.
+- UI programming: Programmed the forge and the upgrade of weapons and equipment.
+- Economy design: Managed the recipes: over 600 lists of materials.
+
+### Story mode
+
+Seven regions, each one a path of stages. A stage shows its waves, the level of its enemies and what it can pay. Three stars in the region open its nightmare version, with stronger enemies and better rewards.
+
+- Level design: Placed enemies, levels and rewards in the stages.
+- Gameplay programming: Programmed the maps, their enemies and their rewards.
+- Narrative design: Wrote the last region: a library, what hides in its basement and every line of dialogue.
+
+### World Boss
+
+A weekly event for the whole community. Everyone brings their own team against the same giant creature, in five tiers with growing rewards.
+
+- Systems design: Took it from the idea to the game: mechanics, calendar and rewards.
+- Game balancing: Balanced the creature and the rewards of each tier.
+
+### Rituals
+
+Rituals turn what the player has into something else. Sacrifice takes four Devikins of the same rarity and returns one, with a chance of a rarer one. Others pass a level on, bring an adult back to the embryo stage or recycle items.
+
+- Systems design: Designed each ritual: what it asks for, what it costs and the odds of the result.
+- UX design: Planned the new screen, with one step at a time.
+
+### Store and battle pass
+
+The store sold packs, offers and items of the season. The battle pass was renewed every month, with a free track and a premium one, and moved forward with bounty hunts, small tasks such as causing a certain amount of damage with one element.
+
+- Monetization: Designed the new store, the seasonal offers, the monthly passes and the ad placements.
+- LiveOps: Chose the themes and planned the events, the missions and the rewards of each month.
+- Data analysis: Followed the sales data to plan the next offers.
+
+### Monthly themes
+
+The town changed with the season, and with it the battle pass, the chores, the costumes and the offers. As technical director I set the theme, the scope and the deadlines for art, animation and marketing.
+
+- Content design: Created the theme of each month, with its items and missions.
+- Technical direction: Set the scope of the art, the roadmap and the delivery dates.
+- Localization: Worked on the localization of the game, in four languages.
+
+### Inventory and marketplace
+
+Everything the player owns sits in the inventory, by type and with filters. In the marketplace, players buy and sell Devikins, weapons, equipment and skills from each other.
+
+- UI programming: Programmed both systems: tabs, filters, pages, favorites, buying and selling.
+
+### Void Adventures
+
+Devikins leave on adventures that take hours of real time. Each one asks for something, such as a personality, an attribute above a number or a ticket, and pays when they come back.
+
+- Content design: Created and updated the adventures, their requirements and what they pay.
+- Economy design: Balanced how much each day of adventures gives.
+
+### Ambassador program
+
+A program for people who make videos and streams about the game, with four tiers, monthly rewards and items to give to their audience.
+
+- Reward design: Created the program: its tiers, how to enter each one and what it gives.
+
+### More screens
+
+I also worked on the interface or on the data of these parts of the game.
+
+
+## Dobro Goranku
+
+- Page: [Dobro Goranku](https://pedrohenrimp.github.io/dobro-goranku)
+- Position: Game Software Engineer
+- Role: Client programming.
+- About: Trading card game for PC and mobile. MoonLabs Studios, online from 2025 to 2026.
+- Programming: UI programming, Onboarding, Localization, Performance optimization, Collection features, Godot development
+
+I was a client programmer on this trading card game. I made the features around the match, from the player's first steps to the card collection. Rules, balance and art were made by the rest of the team.
+
+### Main menu and profile
+
+The menu keeps the way to play on the left and the player on the right: name, level, picture, currencies, missions and news. The mailbox and the friends list open from the icons under the name.
+
+- UI programming: Programmed the profile, with its level, picture and currencies.
+- Social features: Programmed the friends system and the mailbox.
+
+### Missions
+
+Daily, weekly and event missions sit in three tabs. Each one shows its progress and its reward, a timer tells when the next ones arrive, and one button collects everything that is ready.
+
+- UI programming: Programmed the tabs, the progress, the timer and the collection of rewards.
+
+### Tutorial
+
+A guided match teaches the game one step at a time. The menu keeps a shortcut to it, for anyone who wants to learn again.
+
+- Onboarding: Programmed the tutorial, step by step.
+
+### Card collection
+
+Every card has a number for each element and a sign that changes how it grows. When it goes up a level, the player chooses where to spend the points. Cards can be marked as favorites, filtered and put together in decks of 21.
+
+- UI programming: Programmed the card statistics, the favorites and the deck information.
+- Performance optimization: Implemented object pooling: the cards of one page are reused on the next, instead of creating new objects.
+
+### Languages
+
+The game runs in English, Spanish and Portuguese, on computers and on phones. The same menu has to fit in all of them.
+
+- Localization: Programmed the translation system: the texts live outside the screens, so a new language does not change any of them.
+
+## Midnight Hauntings
+
+- Page: [Midnight Hauntings](https://pedrohenrimp.github.io/midnight-hauntings)
+- Position: Solo project, everything but the art
+- Role: Game design and programming. Everything but the art.
+- About: Stealth game for PC, made in Unity. Solo project, coming soon on Steam.
+- Game design: Core loop, Level design, Enemy design
+- Programming: Gameplay programming, AI programming, UI programming, Data persistence, Performance optimization
+- [View on Steam](https://store.steampowered.com/app/4522720/Midnight_Hauntings/)
+- [Code on GitHub](https://github.com/Pedrohenrimp/Midnight-Hauntings)
+
+A personal project. I made everything but the art: the idea, the rules, the levels, the interface and all of the code. The code of the first version is public.
+
+### The goal of a level
+
+Every level is a graveyard. The player has to find the potions, take them to the cauldron and leave through the crypt that it opens. The ritual ends at 3 a.m., which gives three minutes for everything.
+
+- Level design: Built the graveyards, from a small one with a single potion to large ones with ten.
+- Gameplay programming: Programmed movement, dash, potions, cauldron, crypt and clock.
+
+### Light and stealth
+
+Each monster lights the ground it can see, in its own color. Stepping into the light costs a life. Since the danger is drawn on the floor, the player can read the graveyard and choose a path before moving.
+
+- Systems design: Defined how each monster sees, and what a mistake costs.
+- Gameplay programming: Programmed detection, lives and the few seconds of protection after a hit.
+
+### Monsters
+
+Four monsters that ask for different ways of moving. Each one also has a dark version, harder to predict.
+
+- Enemy design: Designed the four monsters and their dark versions.
+- AI programming: Programmed patrols, turns and the chase with NavMesh.
+- Game balancing: Tuned speed, reach and waiting time, level by level.
+
+### Items
+
+Three items help the player, on the keys Q, E and R. Here the shield is active: with one life left, it lets the player pass through the light of a scarecrow.
+
+- Systems design: Designed the items and where they are worth using.
+- Gameplay programming: Programmed their effects and the bar that shows them.
+
+### End of level, saves and settings
+
+Each life left becomes a star. The progress is saved, so the menu offers to continue from the last level.
+
+- UI programming: Programmed the menus, the pause and the end screens.
+- Data persistence: Programmed the saves and the settings.
+
+### Detail that follows the frame rate
+
+Each model checks the frame rate once a second. When it gets too close to the limit, the model gives up one level of detail, and gets it back when there is room.
+
+- What I did: Created and programmed this system. The code is in LODManager.cs.
+
+### Events between objects
+
+The last potion lights the cauldron, the cauldron opens the crypt, the crypt ends the level. Each object only announces its part.
+
+- What I did: Structured the game with events, so a new step does not change the others.
+
+## Biorama
+
+- Page: [Biorama](https://pedrohenrimp.github.io/biorama)
+- Position: Solo project, everything but the art
+- Role: Game design and programming. Everything but the art.
+- About: Platformer for PC, made in Unity. Final project of my degree.
+- Game design: Level design, Progression design, Narrative design, Game feel
+- Programming: Gameplay programming, UI programming, Data persistence
+- [Play on itch.io](https://pedrohenrimp.itch.io/biorama)
+- [Watch gameplay](https://www.youtube.com/watch?v=247FUhtYgkM)
+- [Code on GitHub](https://github.com/Pedrohenrimp/Biorama)
+
+The final project of my degree in Computer Science. I made everything but the art: the idea, the levels, the story, the interface and all of the code, which is public.
+
+### Six biomes
+
+The game has one map for each Brazilian biome. On every map, the player runs and jumps between platforms to collect seven fragments, which look like something from that place.
+
+- Level design: Built the six maps: platforms, jumps and the place of each fragment.
+- Gameplay programming: Programmed running, jumping, collecting and the change of biome.
+- Game feel: Defined the jump by its height and its time, and the code works out the gravity.
+
+### The book of animals
+
+The fragments unlock animals in a book, with scientific name, origin and group. There are twelve, two for each biome, and each one costs three fragments. The next biome only opens when both animals of the current one are in the book.
+
+- Progression design: Set seven fragments on each map and six to unlock everything, so one can be left behind.
+- UI programming: Programmed the book, its pages and the moment an animal is unlocked.
+
+### Story, menu and saves
+
+In 2050, much of the fauna and flora is gone, and an explorer looks for traces of it. The story is told when a new game starts, with pictures and a text that types itself.
+
+- Narrative design: Wrote the story and its ending.
+- UI programming: Programmed the story scenes, the menu and the pause.
+- Data persistence: Programmed the save, with the biome, the position and the fragments already collected.
+
+### Data outside the code
+
+Animals, items and biomes are Unity's ScriptableObjects. A new animal is a new file, with name, description, biome and picture.
+
+- What I did: Structured the data of the book and of the inventory. The code is in ScriptableAssets.
+
+### Camera and parallax
+
+The layers of the background move at different speeds, which gives depth to a 2D map.
+
+- What I did: Programmed the camera, with its limits and smoothing, and the parallax. The code is in Camera.
+
+## AstroRoll
+
+- Page: [AstroRoll](https://pedrohenrimp.github.io/astroroll)
+- Position: Lead Game Programmer
+- Role: Lead programming in VR.
+- About: VR game played in a real wheelchair. SenseGames and UFF.
+- Programming: VR development, Performance optimization, UI programming, Data persistence
+- [Watch gameplay](https://www.youtube.com/watch?v=18hzEL8mBf0)
+
+A VR game played sitting in a real wheelchair, made for Casa da Descoberta, the science museum of my university. I led the development in Unity, in a team of five developers.
+
+### Moving in a real wheelchair
+
+The player sits in a real wheelchair and rolls it around the room. Inside the headset, each meter becomes two. This technique, called redirected movement, fits a lunar station in a small room. To pick something up, the player only has to look at it.
+
+- VR development: Led the work in Unity and set up the project for the headset.
+- Performance optimization: Optimized the game to run on the headset.
+
+### Riddles
+
+On the first floor, the board shows a riddle and three objects. The player looks for the right one on the shelves, picks it up and takes it to the robot. There are three riddles, each one worth points.
+
+- UI programming: Worked on the interface for VR, made of panels inside the station that can be read from the chair.
+
+### Gravity
+
+On the second floor, crates fall under the gravity of other places, such as Mars, with 3.71 m/s2. A light on the floor shows where each one will land, and the player has to roll there in time.
+
+- Data persistence: Programmed the data system of the game.
+
+### AstroRoll, the game
+
+Presents the game and the technique behind it. Demo at ACM IMX 2025, in Niterói.
+
+- What I did: Co-author of Astroroll - The Rolling Space Hero!: A VR Game Using Wheelchairs.
+
+### The study
+
+42 people played the game. The study measured motion sickness, fear of bumping into things and the feeling of being there.
+
+- What I did: Co-author of Designing VR for Wheelchair Players, at SVR 2025.
+
+## GuardaMar
+
+- Page: [GuardaMar](https://pedrohenrimp.github.io/guardamar)
+- Position: Unity Developer
+- Role: Unity development in VR.
+- About: VR game under water. SenseGames and UFF.
+- Programming: VR development, Gameplay programming, Puzzle system, Data logging
+- [Watch gameplay](https://www.youtube.com/watch?v=Y0QI7mtpw6Y)
+
+A VR game in a submarine, about cleaning the sea and healing its animals. I was one of its four developers, and I programmed the movement of the submarine, the puzzles and the logs.
+
+### Driving the submarine
+
+Green rings mark the way, and a robot on the panel teaches one movement at a time.
+
+- Gameplay programming: Programmed the movement system of the submarine.
+
+### Healing animals
+
+Animals that glow are sick. The player catches one with the claws of the submarine, and it waits in a bubble while the player heals it: a marker runs along a bar, and the button has to be pressed on the green.
+
+- Puzzle system: Programmed the puzzle used to heal the animals.
+
+### Cleaning the sea
+
+The seabed is covered with trash of several kinds. The panel counts what is left and the score, and a bar shows how much time there is.
+
+- Data logging: Programmed the log system of the game.
+
+## Canoa Yamí
+
+- Page: [Canoa Yamí](https://pedrohenrimp.github.io/canoa-yami)
+- Position: Lead Game Programmer
+- Role: Lead programming in VR.
+- About: VR game on a river at night. SenseGames and UFF.
+- Programming: VR development, Gameplay programming, Weather system, Collectibles, Animation, UI programming, Performance optimization, Data persistence
+- [Watch gameplay](https://www.youtube.com/watch?v=cunXSbTFI4E)
+
+A VR game on a river at night, with exercises of breathing and of naming feelings. I led the development in Unity and made all of the gameplay, the weather, the collectibles and the animations.
+
+### Paddling down the river
+
+The player paddles with the controllers, and small cards show which button to press. There are rocks and fallen trees along the way.
+
+- Gameplay programming: Programmed all of the gameplay, starting with the paddle and the movement of the canoe.
+- VR development: Led the work in Unity and set up the project for the headset.
+- Performance optimization: Optimized the game to run on the headset.
+
+### Storm and clear sky
+
+The trip starts under heavy clouds and lightning. When the canoe reaches the stone figure, the storm gives way to a clear sky with stars.
+
+- Weather system: Programmed the weather and how it changes during the trip.
+
+### Breathing exercise
+
+A stone figure in the middle of the river sets the pace and tells when to breathe in and when to breathe out. The game counts the correct breaths, up to five, and answers each one with a short message.
+
+- Gameplay programming: Programmed the exercise: its pace, the count of breaths and the answers.
+- UI programming: Worked on the interface for VR: messages and counter close to the figure, where the player is already looking.
+
+### Stars to collect
+
+After the exercise, stars float over the river, and the player steers the canoe to collect them.
+
+- Collectibles: Programmed the stars and how the canoe collects them.
+
+### Naming feelings
+
+An elder rides along and tells memories of his life. After each one, the game asks what he is feeling, and the player chooses between four feelings.
+
+- Animation: Made the animations of the game.
+- Data persistence: Programmed the data system of the game.
