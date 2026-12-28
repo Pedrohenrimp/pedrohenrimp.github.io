@@ -9,7 +9,7 @@ I design game systems and write the code that runs them. I lead design and progr
 - [Space Defense](https://pedrohenrimp.github.io/space-defense): Game design and programming. Everything but the art. Idle tower defense for mobile. Aurecas, 2025 to now.
 - [Devikins](https://pedrohenrimp.github.io/devikins): Game design and client programming. Turn-based RPG for Android, iOS and PC. MoonLabs Studios, 2021 to 2026.
 - [Dobro Goranku](https://pedrohenrimp.github.io/dobro-goranku): Client programming. Trading card game for PC and mobile. MoonLabs Studios, online from 2025 to 2026.
-- [Midnight Hauntings](https://pedrohenrimp.github.io/midnight-hauntings): Game design and programming. Everything but the art. Stealth game for PC, made in Unity. Solo project, coming soon on Steam.
+- [Midnight Hauntings](https://pedrohenrimp.github.io/midnight-hauntings): Game design and programming. Everything but the art. Stealth action game for PC. Solo project, coming soon on Steam.
 - [Biorama](https://pedrohenrimp.github.io/biorama): Game design and programming. Everything but the art. Platformer for PC, made in Unity. Final project of my degree.
 - [AstroRoll](https://pedrohenrimp.github.io/astroroll): Lead programming in VR. VR game played in a real wheelchair. SenseGames and UFF.
 - [GuardaMar](https://pedrohenrimp.github.io/guardamar): Unity development in VR. VR game under water. SenseGames and UFF.
@@ -246,53 +246,71 @@ The game runs in English, Spanish and Portuguese, on computers and on phones. Th
 - Page: [Midnight Hauntings](https://pedrohenrimp.github.io/midnight-hauntings)
 - Position: Solo project, everything but the art
 - Role: Game design and programming. Everything but the art.
-- About: Stealth game for PC, made in Unity. Solo project, coming soon on Steam.
-- Game design: Core loop, Level design, Enemy design
-- Programming: Gameplay programming, AI programming, UI programming, Data persistence, Performance optimization
+- About: Stealth action game for PC. Solo project, coming soon on Steam.
+- Game design: Core loop, Level design, Enemy design, Boss design, Economy design
+- Programming: Gameplay programming, AI programming, UI programming, Accessibility, Localization
 - [View on Steam](https://store.steampowered.com/app/4522720/Midnight_Hauntings/)
-- [Code on GitHub](https://github.com/Pedrohenrimp/Midnight-Hauntings)
+- [Game website](https://midnighthauntings.dromengames.com/)
 
-A personal project. I made everything but the art: the idea, the rules, the levels, the interface and all of the code. The code of the first version is public.
+A personal project, made under the name of my own studio, Dromen Games. I made everything but the art: the idea, the rules, the levels, the interface and all of the code.
 
-### The goal of a level
+### One night
 
-Every level is a graveyard. The player has to find the potions, take them to the cauldron and leave through the crypt that it opens. The ritual ends at 3 a.m., which gives three minutes for everything.
+Every night is a small stage. The player carries flasks of light to the cauldron, which turns the clock back, and leaves through the crypt when the cauldron is full. The clock runs from midnight to three in the morning. The campaign has 20 nights in four chapters.
 
-- Level design: Built the graveyards, from a small one with a single potion to large ones with ten.
-- Gameplay programming: Programmed movement, dash, potions, cauldron, crypt and clock.
+- Level design: Designed the 20 nights and the order in which each rule shows up.
+- Systems design: Defined the clock, the flasks, the stars and the three difficulty levels.
+- Gameplay programming: Programmed movement, dodge, scarf, flasks, cauldron and clock.
 
 ### Light and stealth
 
-Each monster lights the ground it can see, in its own color. Stepping into the light costs a life. Since the danger is drawn on the floor, the player can read the graveyard and choose a path before moving.
+Each monster lights the ground it can see, in its own color. The danger is drawn on the floor, so the player can read the stage and choose a path before moving. A monster only falls from behind, or when it is dizzy. Position matters more than speed.
 
-- Systems design: Defined how each monster sees, and what a mistake costs.
-- Gameplay programming: Programmed detection, lives and the few seconds of protection after a hit.
+- Systems design: Defined how sight, noise and hiding work, and what a mistake costs.
+- Gameplay programming: Programmed detection, tall grass, silent steps and the dodge that makes monsters dizzy when it comes at the last moment.
+
+### Scenery as a tool
+
+The theater is part of the fight. A cut rope drops a sandbag or a whole facade, and stripes on the floor show where it will land. The facades have a window: whoever stands right under it is safe.
+
+- Level design: Placed the ropes, the facades and the sandbags of each stage.
+- Gameplay programming: Programmed what falls, who it hits and the new paths of the monsters around it.
 
 ### Monsters
 
-Four monsters that ask for different ways of moving. Each one also has a dark version, harder to predict.
+Each monster asks for a different way of moving. Besides what they see, they react to footsteps, to things that fall, to a flask that is missing and to calls from the others. Each one also has a dark version.
 
-- Enemy design: Designed the four monsters and their dark versions.
-- AI programming: Programmed patrols, turns and the chase with NavMesh.
-- Game balancing: Tuned speed, reach and waiting time, level by level.
+- Enemy design: Designed the monsters, their dark versions and the nights where they meet.
+- AI programming: Programmed sight, hearing, search, calls for help and pathfinding.
+- Game balancing: Tuned range, angle, speed and reaction time of each one.
 
-### Items
+### Bosses
 
-Three items help the player, on the keys Q, E and R. Here the shield is active: with one life left, it lets the player pass through the light of a scarecrow.
+Each chapter ends with a boss. The attacks are drawn on the floor before they land, with the same visual language of the other nights.
 
-- Systems design: Designed the items and where they are worth using.
-- Gameplay programming: Programmed their effects and the bar that shows them.
+- Boss design: Designed the four fights, with their attacks and phases.
+- Gameplay programming: Programmed the attacks, the warnings on the floor and the changes of phase.
 
-### End of level, saves and settings
+### The Long Night, a roguelite mode
 
-Each life left becomes a star. The progress is saved, so the menu offers to continue from the last level.
+A climb of four floors with a single life. The player chooses a path on the map, wins nights, picks cards and meets a shop, rests and events on the way. There are 48 cards in five families, and four characters with their own rules.
 
-- UI programming: Programmed the menus, the pause and the end screens.
+- Systems design: Designed the map, the cards, the pairs of cards that combine and the four characters.
+- Economy design: Defined prices, rewards and what stays from one climb to the next.
+- Gameplay programming: Programmed the effects of the cards and the generation of each climb.
+
+### Interface and accessibility
+
+The menus work with keyboard, mouse and gamepad. The Comfort tab changes text size, contrast, game speed, camera shake and flashes, and adds stripes to the danger areas, so they do not depend on color. The game comes in 12 languages.
+
+- UI programming: Programmed the menus, the interface of the match and the remapping of the controls.
+- Accessibility: Defined and programmed the comfort options.
+- Localization: Programmed the text system, with the 12 languages outside the screens.
 - Data persistence: Programmed the saves and the settings.
 
 ### Detail that follows the frame rate
 
-Each model checks the frame rate once a second. When it gets too close to the limit, the model gives up one level of detail, and gets it back when there is room.
+The first version of the game was made in Unity, and its code is public. Each model checks the frame rate once a second. When it gets too close to the limit, the model gives up one level of detail, and gets it back when there is room.
 
 - What I did: Created and programmed this system. The code is in LODManager.cs.
 
@@ -300,7 +318,7 @@ Each model checks the frame rate once a second. When it gets too close to the li
 
 The last potion lights the cauldron, the cauldron opens the crypt, the crypt ends the level. Each object only announces its part.
 
-- What I did: Structured the game with events, so a new step does not change the others.
+- What I did: Structured the game with events, so a new step does not change the others. The whole project is in this repository.
 
 ## Biorama
 
